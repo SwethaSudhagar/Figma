@@ -1,0 +1,51 @@
+:root {
+  --color-scheme-grays-black: var(--color-contrast-light-grays-black);
+  --color-scheme-accents-yellow: var(--color-contrast-light-accents-yellow);
+  --color-icon-default-default: var(--color-primitives-gray-900);
+  --color-contrast-light-grays-black: rgba(0, 0, 0, 1);
+  --color-contrast-dark-grays-black: rgba(0, 0, 0, 1);
+  --color-contrast-light-accents-yellow: rgba(255, 204, 0, 1);
+  --color-contrast-dark-accents-yellow: rgba(255, 214, 0, 1);
+  --color-primitives-gray-900: rgba(30, 30, 30, 1);
+  --color-primitives-white-1000: rgba(255, 255, 255, 1);
+}
+
+/*
+
+To enable a theme in your HTML, simply add one of the following data attributes to an HTML element, like so:
+
+<body data-color-scheme-mode="light">
+    <!-- the rest of your content -->
+</body>
+
+You can apply the theme on any DOM node, not just the `body`
+
+*/
+
+[data-color-scheme-mode="light"] {
+  --color-scheme-grays-black: var(--color-contrast-light-grays-black);
+  --color-scheme-accents-yellow: var(--color-contrast-light-accents-yellow);
+}
+
+[data-color-scheme-mode="dark"] {
+  --color-scheme-grays-black: var(--color-contrast-dark-grays-black);
+  --color-scheme-accents-yellow: var(--color-contrast-dark-accents-yellow);
+}
+
+[data-color-mode="SDS-light"] {
+  --color-icon-default-default: var(--color-primitives-gray-900);
+}
+
+[data-color-mode="SDS-dark"] {
+  --color-icon-default-default: var(--color-primitives-white-1000);
+}
+
+[data-color-contrast-mode="default"] {
+  --color-contrast-light-accents-yellow: rgba(255, 204, 0, 1);
+  --color-contrast-dark-accents-yellow: rgba(255, 214, 0, 1);
+}
+
+[data-color-contrast-mode="increased-contrast"] {
+  --color-contrast-light-accents-yellow: rgba(161, 106, 0, 1);
+  --color-contrast-dark-accents-yellow: rgba(254, 223, 67, 1);
+}

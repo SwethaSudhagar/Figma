@@ -1,0 +1,53 @@
+.frame {
+  background: linear-gradient(0deg, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 100%);
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+  background-color: var(--color-scheme-grays-black);
+}
+
+.frame .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 139px;
+  background-color: #d9d9d9;
+}
+
+.frame .foodie-land {
+  position: absolute;
+  top: 65px;
+  left: 75px;
+  font-family: "Instrument Serif-Italic", Helvetica;
+  font-weight: 400;
+  font-style: italic;
+  color: #000000;
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .div {
+  position: absolute;
+  top: 14px;
+  left: 934px;
+  width: 292px;
+  height: 112px;
+  background-color: var(--color-icon-default-default);
+  border-radius: 10px;
+}
+
+.frame .text-wrapper {
+  position: absolute;
+  top: 51px;
+  left: 1023px;
+  font-family: "Instrument Serif-Italic", Helvetica;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--color-scheme-accents-yellow);
+  font-size: 40px;
+  letter-spacing: 0;
+  line-height: normal;
+}
